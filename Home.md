@@ -43,6 +43,21 @@ We're going to start off by creating a robot program that will drive the robot l
 
 In order to do this we only need to know two things: how to read control values from a joystick and how to write control values to a motor.  Once we know how to do these two things, it's relatively easy to expand our knowledge to things like reading sensors (e.g. a color or distance sensor) and operating the motor in more sophisticated modes (e.g. constant velocity or constant position mode.
 
+## A note on software design
+
+We can place a lot of requirements on the design of new software.  For example, "The software *shall* follow good object-oriented programming methodologies" or "The software *shall* meet ISO 26262 and MISRA standards for software safety".  Here are my top three requirements, in order of priority:
+
+1. The software *shall* perform its intended function
+2. The software *shall* be understandable and maintainable
+3. The software *shall* be efficient for its task
+
+## Some quick pointers specific to the WPI robot code
+
+1. All of our classes start with package frc.robot;
+2. Import any external classes needed
+3. Creating objects belongs in an _init_ method
+4. Repetitive operations below in a _periodic_ method
+
 ## Reading joystick values
 
 There are at least two different libraries we can use to read joystick values.  The basic Joystick class ([edu.wpi.first.wpilibj.Joystick](https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/Joystick.html)) is fairly generic and only requires that we know two different methods (getRawButton, getRawAxis) to read any joystick value.  However, it does require that we determine the index for any button or axis that we want to use.  This isn't hard, but it's a little tedious.
@@ -60,12 +75,36 @@ For now, we're going to control the left wheels with the left analog stick, and 
 We start by importing the library into the class we're working in:
 `import edu.wpi.first.wpilibj.XboxController;`
 
-Next we have to create the controller object.  For now, we'll just create one, called `driverController`
+Next we have to create the controller object.  For now, we'll just create one, called driverController:
 `public XboxController driverController;`
 
 Finally, we read the joystick
 `leftPower = driverController.getY(GenericHID.Hand.kLeft);`
 
+## I lied.  We're going to learn three things
+
+Debugging robot code can be tricky.  The Smart Dashboard can be used to view internal variables
+
+`import import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;`
+`SmartDashboard.putNumber("Left Power", leftPower);`
+
+## Controlling the motor
+
+APIs may vary a bit depending on the motor type.  We use Falcon 500 motors for our chassis, which use the TalonFX motor classes.
+
+import libraries:
+
+`import com.ctre.phoenix.motorcontrol.can.WPI_TalonFX;
+import edu.wpi.first.wpilibj.SpeedControllerGroup;`
+
+Instantiate the motor objects:
+
+`rightFront= new WPI_TalonFX(config_hw.rightFrontCAN);`
+
+Control power to the motor:
+`rightFront.sset(ControlMode.PercentOutput, rightPower)`
 
 
-double leftPower = 
+
+
+
