@@ -104,6 +104,9 @@ Instantiate the motor objects:
 Control power to the motor:
 `rightFront.sset(ControlMode.PercentOutput, rightPower)`
 
+[CTRE Phoenix Libraries](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases)
+
+
 
 
 
