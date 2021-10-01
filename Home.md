@@ -19,7 +19,7 @@ The WPI libraries include a specially-configured version of Visual Studio Code. 
 
 `> git clone https://github.com/FRC8592/Robot-Go.git` 
 
-All of our software efforts will make use of the git Source Control Management (SCM).  Using an SCM like git has many advantages:
+All of our software efforts will make use of git Source Control Management (SCM).  Using an SCM like git has many advantages:
 * Our code is shared with the team.  Anyone can see our code and anyone can modify our code.  It can be downloaded anywhere.
 ** A useful collary is that our code is inherently backed up on github.  If something happens to our laptop, we don't lose any work.
 * Our software can be modified in private branches.  This let's multiple people make changes to the code without interfering with each other.  Modified code is merged to the main branch only after it is tested and ready to share.
