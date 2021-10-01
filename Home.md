@@ -2,6 +2,8 @@
 
 This wiki provides an introduction to the basic commands and procedures required to make a robot go.  The primary reference source for most of the information here is the [WPI FRC documentation](https://docs.wpilib.org/en/stable/) wiki.  The WPI documentation covers most aspects of robot design and build, but we will focus on software here.
 
+The information presented here assumes that you have a basic familiarity with Java and git SCM.  If you aren't familiar with these things, don't worry.  Some of the information here may not make sense to you, but we'll help you get through it.
+
 # Getting Started
 
 ## Development System Requirements
@@ -20,7 +22,7 @@ The WPI libraries include a specially-configured version of Visual Studio Code. 
 
 `> git clone https://github.com/FRC8592/Robot-Go.git`
 
-we're going to all work on our own branch so that we don't overwrite each other's code.  After cloning the repository, change into the new directory and create a personal branch:
+We're going to all work on our own branch so that we don't overwrite each other's code.  After cloning the repository, change into the new directory and create a personal branch:
 
 `> git checkout -b <my name>`
 
