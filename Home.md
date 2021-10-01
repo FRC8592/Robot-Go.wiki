@@ -33,5 +33,8 @@ All of our software efforts will make use of git Source Control Management (SCM)
 * Our software can be modified in private branches.  This let's multiple people make changes to the code without interfering with each other.  Modified code is merged to the main branch only after it is tested and ready to share.
 * Git lets us _tag_ our code to identify and retrieve an important version.  For example, we may want to tag the code we take to a competition so that we know exactly what is on the robot.
 
+## Creating a new robot project
+
+We're going to create a new, blank project skeleton.
 
 
