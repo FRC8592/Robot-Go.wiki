@@ -6,7 +6,8 @@ This wiki provides an introduction to the basic commands and procedures required
 
 ## Development System Requirements
 Creating software for an FRC robot requires the installation of a few software packages on a Windows system:
-* 
+
+* [git SCM](https://git-scm.com/download/win)
 * The [FRC Game Tools](https://www.ni.com/en-us/support/downloads/drivers/download.frc-game-tools.html#369633)
 * The Java/C++ [WPI Libraries](https://github.com/wpilibsuite/allwpilib/releases)
 * You _do not_ need to install LabView
