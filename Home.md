@@ -18,7 +18,13 @@ The WPI libraries include a specially-configured version of Visual Studio Code. 
 
 ## Cloning the Robot-Go repository
 
-`> git clone https://github.com/FRC8592/Robot-Go.git` 
+`> git clone https://github.com/FRC8592/Robot-Go.git`
+
+we're going to all work on our own branch so that we don't overwrite each other's code.  After cloning the repository, change into the new directory and create a personal branch:
+
+`> git checkout -b <my name>`
+
+The git checkout command is used to switch among branches.  The -b option tells git to create a new branch.
 
 All of our software efforts will make use of git Source Control Management (SCM).  Using an SCM like git has many advantages:
 * Our code is shared with the team.  Anyone can see our code and anyone can modify our code.  It can be downloaded anywhere.  A useful collary is that our code is inherently backed up on github.  If something happens to our laptop, we don't lose any work.
