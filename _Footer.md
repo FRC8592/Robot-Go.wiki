@@ -1,0 +1,1 @@
+The wiki lets me create a custom footer.  So, we have a custom footer.
