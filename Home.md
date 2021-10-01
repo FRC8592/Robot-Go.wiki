@@ -37,4 +37,16 @@ All of our software efforts will make use of git Source Control Management (SCM)
 
 We're going to create a new, blank project skeleton.
 
+# Making the Robot Go!
 
+We're going to start off by creating a robot program that will drive the robot like a tank.  The left and right sides of the robot will be controlled by independent joysticks and the result will emulate the way a tank with treads drives.  Once we have our basic tank drive working, we'll add additional features.
+
+In order to do this we only need to know two things: how to read control values from a joystick and how to write control values to a motor.  Once we know how to do these two things, it's relatively easy to expand our knowledge to things like reading sensors (e.g. a color or distance sensor) and operating the motor in more sophisticated modes (e.g. constant velocity or constant position mode.
+
+## Reading joystick values
+
+There are at least two different libraries we can use to read joystick values.  The basic Joystick class ((edu.wpi.first.wpilibj.Joystick) is fairly generic and only requires that we know two different methods (getRawButton, getRawAxis) to read any joystick value.  However, it does require that we determine the index for any button or axis that we want to use.  This isn't hard, but it's a little tedious.
+
+In contrast, the XboxController class ([edu.wpi.first.wpilibj.XboxController](https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/XboxController.html)) requires the use of many different methods, but they are all named after the button or axis that they read and all work in the same way.
+
+https://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/XboxController.html
