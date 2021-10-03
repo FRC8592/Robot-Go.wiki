@@ -12,7 +12,7 @@ Before we start coding anything for the robot, we should plan out how we want to
 
 For now, we're going to control the left wheels with the left analog stick, and the right wheels with the right analog stick.
 
-### The code
+# The code
 
 The first step is to import the library for the joystick class we want to use:
 `import edu.wpi.first.wpilibj.XboxController;`
