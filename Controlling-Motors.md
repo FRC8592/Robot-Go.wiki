@@ -34,9 +34,11 @@ import com.ctre.phoenix.motorcontrol.can.WPI_TalonFX;    // Include if using Fal
 ## Instantiating the motor objects (examples):
 
 `turretRotate = new WPI_TalonSRX(12);                    // Example CAN bus ID is 12
+
 turretFlywheel = new WPI_TalonFX(7);                    // Example CAN bus ID is 7`
 
 ## Controlling power to the motor
 
 `turretRotate(ControlMode.PercentOutput, 0.55)          // Set turret rotate motor to 55% power
+
 turretFlywheel(ControlMode.PercentOutput, -1.0)        // Set flywheel motor to -100% (reverse) power`
