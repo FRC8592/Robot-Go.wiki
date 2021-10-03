@@ -25,20 +25,20 @@ For both types of motor controllers, we generally want to import the controlMode
 
 We will also need to import the WPI_TalonSRX or WPI_TalonFX libraries, depending on what type of controllers we are using.
 
-`import com.ctre.phoenix.motorcontrol.ControlMode;
+`import com.ctre.phoenix.motorcontrol.ControlMode;`
 
-import com.ctre.phoenix.motorcontrol.can.WPI_TalonSRX;   // Include if using Talon SRX controller
+`import com.ctre.phoenix.motorcontrol.can.WPI_TalonSRX;   // Include if using Talon SRX controller`
 
-import com.ctre.phoenix.motorcontrol.can.WPI_TalonFX;    // Include if using Falcon 500 motor`
+`import com.ctre.phoenix.motorcontrol.can.WPI_TalonFX;    // Include if using Falcon 500 motor`
 
 ## Instantiating the motor objects (examples):
 
-`turretRotate = new WPI_TalonSRX(12);                    // Example CAN bus ID is 12
+`turretRotate = new WPI_TalonSRX(12);                    // Example CAN bus ID is 12`
 
-turretFlywheel = new WPI_TalonFX(7);                    // Example CAN bus ID is 7`
+`turretFlywheel = new WPI_TalonFX(7);                    // Example CAN bus ID is 7`
 
 ## Controlling power to the motor
 
-`turretRotate(ControlMode.PercentOutput, 0.55)          // Set turret rotate motor to 55% power
+`turretRotate(ControlMode.PercentOutput, 0.55)          // Set turret rotate motor to 55% power`
 
-turretFlywheel(ControlMode.PercentOutput, -1.0)        // Set flywheel motor to -100% (reverse) power`
+`turretFlywheel(ControlMode.PercentOutput, -1.0)        // Set flywheel motor to -100% (reverse) power`
