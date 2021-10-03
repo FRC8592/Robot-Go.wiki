@@ -60,7 +60,8 @@ We can place a lot of requirements on the design of new software.  For example, 
 
 ## Basic robot functions
 
-### [Reading joystick values](https://github.com/FRC8592/Robot-Go/wiki/Reading-joystick-values)
+* [Reading joystick values](https://github.com/FRC8592/Robot-Go/wiki/Reading-joystick-values)
+* [Controlling Motors](https://github.com/FRC8592/Robot-Go/wiki/Controlling-Motors)
 
 ### Basic smart dashboard instrumentation
 
@@ -68,27 +69,4 @@ Debugging robot code can be tricky.  The Smart Dashboard can be used to view int
 
 `import import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;`
 `SmartDashboard.putNumber("Left Power", leftPower);`
-
-## Controlling the motor
-
-APIs may vary a bit depending on the motor type.  We use Falcon 500 motors for our chassis, which use the TalonFX motor classes.
-
-import libraries:
-
-`import com.ctre.phoenix.motorcontrol.can.WPI_TalonFX;
-import edu.wpi.first.wpilibj.SpeedControllerGroup;`
-
-Instantiate the motor objects:
-
-`rightFront= new WPI_TalonFX(config_hw.rightFrontCAN);`
-
-Control power to the motor:
-`rightFront.sset(ControlMode.PercentOutput, rightPower)`
-
-[CTRE Phoenix Libraries](https://github.com/CrossTheRoadElec/Phoenix-Releases/releases)
-
-
-
-
-
 
