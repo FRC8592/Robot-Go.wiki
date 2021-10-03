@@ -25,9 +25,9 @@ For both types of motor controllers, we generally want to import the controlMode
 
 We will also need to import the WPI_TalonSRX or WPI_TalonFX libraries, depending on what type of controllers we are using.
 
-`import com.ctre.phoenix.motorcontrol.ControlMode;
-import com.ctre.phoenix.motorcontrol.can.WPI_TalonSRX;   // Include if using Talon SRX controller
-import com.ctre.phoenix.motorcontrol.can.WPI_TalonFX;    // Include if using Falcon 500 motor`
+`import com.ctre.phoenix.motorcontrol.ControlMode;`
+`import com.ctre.phoenix.motorcontrol.can.WPI_TalonSRX;   // Include if using Talon SRX controller`
+`import com.ctre.phoenix.motorcontrol.can.WPI_TalonFX;    // Include if using Falcon 500 motor`
 
 ## Instantiating the motor objects (examples):
 
