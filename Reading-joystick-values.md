@@ -15,10 +15,13 @@ For now, we're going to control the left wheels with the left analog stick, and 
 # The code
 
 The first step is to import the library for the joystick class we want to use:
+
 `import edu.wpi.first.wpilibj.XboxController;`
 
 Next we have to create the controller object.  For now, we'll just create one, called driverController:
+
 `public XboxController driverController;`
 
 Finally, we read the joystick
+
 `leftPower = driverController.getY(GenericHID.Hand.kLeft);`
